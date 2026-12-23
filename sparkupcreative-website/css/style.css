@@ -780,3 +780,15 @@ body.intro-wait .hdr{transform:translateY(-100%)}
 .team-row{grid-template-columns:repeat(6,1fr)}
 @media (max-width:1100px){.team-row,.team-row[style]{grid-template-columns:repeat(3,1fr) !important}}
 @media (max-width:600px){.team-row,.team-row[style]{grid-template-columns:repeat(2,1fr) !important}}
+
+/* bold CTA button (about page, Aslam card) */
+.btn-hero{position:relative;display:inline-flex;align-items:center;gap:22px;align-self:flex-start;margin-top:10px;padding:14px 14px 14px 26px;border-radius:999px;background:var(--lime);color:var(--ink);overflow:hidden;isolation:isolate;box-shadow:0 0 0 1px rgba(200,255,0,.35),0 18px 50px -12px rgba(200,255,0,.55);transition:transform .35s cubic-bezier(.3,1.4,.5,1),box-shadow .35s}
+.btn-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s;z-index:-1}
+.btn-hero:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 0 0 1px rgba(200,255,0,.6),0 26px 70px -10px rgba(200,255,0,.7)}
+.btn-hero:hover:before{transform:translateX(120%)}
+.bh-txt b{display:block;font-size:clamp(19px,1.5vw,23px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.bh-txt small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-top:4px}
+.bh-ic{width:50px;height:50px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;flex:none;transition:transform .35s}
+.bh-ic svg{width:18px;height:18px}
+.btn-hero:hover .bh-ic{transform:rotate(-45deg)}
+@media (prefers-reduced-motion:reduce){.btn-hero,.btn-hero:before,.bh-ic{transition:none}}
