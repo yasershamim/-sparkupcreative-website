@@ -3,11 +3,12 @@
    Items with an empty "yt" show as "Coming soon". Newest articles go at the top of "articles". */
 window.ASLAM = {
   ref: "https://yasershamim.com/?ref=aslam",
+  // Paste each profile link inside the quotes. Buttons without a link show as "Soon".
   socials: [
-    // { label: "YouTube",   url: "" },
-    // { label: "Instagram", url: "" },
-    // { label: "Facebook",  url: "" },
-    // { label: "X",         url: "" }
+    { id: "youtube",   label: "YouTube",   url: "" },
+    { id: "instagram", label: "Instagram", url: "https://www.instagram.com/aslambarkaatisparkup/" },
+    { id: "facebook",  label: "Facebook",  url: "" },
+    { id: "x",         label: "X",         url: "" }
   ],
   featured: {
     title: "The Biggest Story in the World",

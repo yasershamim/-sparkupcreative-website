@@ -42,7 +42,7 @@
       <a class="btn btn-lime" href="#videos">Watch his videos <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
       <a class="btn btn-ghost" style="color:#fff" href="#articles">Read articles</a>
     </div>
-    <div class="as-soc rv d4" id="soc"></div>
+    <div class="socs rv d4" id="soc"></div>
   </div>
 </section>
 
@@ -164,6 +164,7 @@
 </main>
 <footer class="ftr"></footer>
 <script src="/aslam/content.js"></script>
+<script src="/aslam/socials.js"></script>
 <script>
 (function(){
 const D=window.ASLAM,A='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11M9 4l4 4-4 4"/></svg>';
@@ -174,7 +175,7 @@ const ytBox=(id,poster,title)=>id
   ?`<div class="yt" data-yt="${esc(id)}" role="button" tabindex="0" aria-label="Play ${esc(title)}"><img src="${poster||ytThumb(id)}" alt="${esc(title)}" loading="lazy"><div class="play"><i>${PLAY}</i></div></div>`
   :`<div class="yt is-soon"><img src="${poster}" alt="${esc(title)}" loading="lazy"><span class="soon">Coming soon on YouTube</span><div class="play"><i>${PLAY}</i></div></div>`;
 // socials
-document.getElementById('soc').innerHTML=(D.socials||[]).filter(s=>s.url).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join('');
+aslamSocials(document.getElementById('soc'),D.socials);
 // featured
 const F=D.featured;
 document.getElementById('feat').innerHTML=ytBox(F.yt,F.poster,F.title);
