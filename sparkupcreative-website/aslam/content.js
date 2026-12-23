@@ -37,6 +37,7 @@ window.ASLAM = {
     {
       slug: "the-biggest-story-of-2026",
       title: "The Biggest Story of 2026: What AI Really Changed",
+      title_hi: "AI की सबसे बड़ी कहानी: 2026 में असल में क्या बदला",
       excerpt: "Over 164,000 tech jobs gone, AI agents doing real work and robots on factory floors. But every change has a second side too.",
       date: "23 Dec 2026",
       read: "5 min",

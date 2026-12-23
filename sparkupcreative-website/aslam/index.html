@@ -189,7 +189,7 @@ document.getElementById('reels').innerHTML=D.reels.map(r=>{const live=!!r.yt;con
   return `<${tag} class="reel9 rv"${href}><img src="${r.poster}" alt="${esc(r.title)}" loading="lazy"><div class="cap"><span class="mono">${live?'Watch':'Coming soon'}</span><span>${esc(r.title)}</span></div></${tag}>`}).join('');
 // articles
 const P=D.articles||[];
-document.getElementById('posts').innerHTML=P.map(p=>`<a class="post rv" href="/aslam/articles/${esc(p.slug)}"><div class="meta"><b>${esc(p.tag)}</b><span>${esc(p.date)} · ${esc(p.read)}</span></div><h4>${esc(p.title)}</h4><p>${esc(p.excerpt)}</p><span class="sq"><i>${A}</i>Read article</span></a>`).join('')
+document.getElementById('posts').innerHTML=P.map(p=>`<a class="post rv" href="/aslam/articles/${esc(p.slug)}"><div class="meta"><b>${esc(p.tag)}</b><span>${esc(p.date)} · ${esc(p.read)}</span></div><h4>${esc(p.title)}</h4>${p.title_hi?`<p class="hi" lang="hi" style="font-size:16px;color:#333">${esc(p.title_hi)}</p>`:''}<p>${esc(p.excerpt)}</p><div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span class="sq"><i>${A}</i>Read article</span><span class="langs">English · <span>हिंदी</span></span></div></a>`).join('')
   +(P.length<3?`<div class="post empty"><span class="mono">Next article</span><p>New articles follow every video. Check back soon.</p></div>`:'');
 // click-to-load YouTube
 document.addEventListener('click',e=>{const b=e.target.closest('.yt[data-yt]');if(!b)return;b.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0" title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`});
