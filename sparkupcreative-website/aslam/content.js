@@ -5,10 +5,10 @@ window.ASLAM = {
   ref: "https://yasershamim.com/?ref=aslam",
   // Paste each profile link inside the quotes. Buttons without a link show as "Soon".
   socials: [
-    { id: "youtube",   label: "YouTube",   url: "" },
+    { id: "youtube",   label: "YouTube",   url: "https://www.youtube.com/@aslambarkaati" },
     { id: "instagram", label: "Instagram", url: "https://www.instagram.com/aslambarkaatisparkup/" },
-    { id: "facebook",  label: "Facebook",  url: "" },
-    { id: "x",         label: "X",         url: "" }
+    { id: "facebook",  label: "Facebook",  url: "https://www.facebook.com/profile.php?id=61596979434211" },
+    { id: "x",         label: "X",         url: "https://x.com/MohdAslamA10616" }
   ],
   featured: {
     title: "The Biggest Story in the World",
