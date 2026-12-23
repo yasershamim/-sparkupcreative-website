@@ -780,3 +780,33 @@ body.intro-wait .hdr{transform:translateY(-100%)}
 .team-row{grid-template-columns:repeat(6,1fr)}
 @media (max-width:1100px){.team-row,.team-row[style]{grid-template-columns:repeat(3,1fr) !important}}
 @media (max-width:600px){.team-row,.team-row[style]{grid-template-columns:repeat(2,1fr) !important}}
+
+/* bold CTA button (about page, Aslam card) */
+.btn-hero{position:relative;display:inline-flex;align-items:center;gap:22px;align-self:flex-start;margin-top:10px;padding:14px 14px 14px 26px;border-radius:999px;background:var(--lime);color:var(--ink);overflow:hidden;isolation:isolate;box-shadow:0 0 0 1px rgba(200,255,0,.35),0 18px 50px -12px rgba(200,255,0,.55);transition:transform .35s cubic-bezier(.3,1.4,.5,1),box-shadow .35s}
+.btn-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s;z-index:-1}
+.btn-hero:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 0 0 1px rgba(200,255,0,.6),0 26px 70px -10px rgba(200,255,0,.7)}
+.btn-hero:hover:before{transform:translateX(120%)}
+.bh-txt b{display:block;font-size:clamp(19px,1.5vw,23px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.bh-txt small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-top:4px}
+.bh-ic{width:50px;height:50px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;flex:none;transition:transform .35s}
+.bh-ic svg{width:18px;height:18px}
+.btn-hero:hover .bh-ic{transform:rotate(-45deg)}
+@media (prefers-reduced-motion:reduce){.btn-hero,.btn-hero:before,.bh-ic{transition:none}}
+
+/* social buttons (Aslam) */
+.socs{display:flex;flex-wrap:wrap;gap:10px}
+.soc{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 18px 0 6px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#f2f2ee;font-weight:500;font-size:14.5px;letter-spacing:-.01em;transition:transform .3s cubic-bezier(.3,1.4,.5,1),background .3s,border-color .3s,box-shadow .3s}
+.soc-ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none;transition:transform .35s}
+.soc-ic svg{width:18px;height:18px}
+.soc-youtube .soc-ic{background:#ff0033}
+.soc-instagram .soc-ic{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.soc-facebook .soc-ic{background:#1877f2}
+.soc-x .soc-ic{background:#000;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+a.soc:hover{transform:translateY(-3px);background:rgba(200,255,0,.1);border-color:var(--lime);box-shadow:0 14px 34px -14px rgba(200,255,0,.6)}
+a.soc:hover .soc-ic{transform:rotate(-8deg) scale(1.08)}
+.soc.is-soon{opacity:.5;cursor:default}
+.soc.is-soon .soc-ic{filter:grayscale(1)}
+.soc-l small{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;margin-left:8px;color:var(--lime);vertical-align:1px}
+.light .soc,.white .soc{background:#fff;border-color:var(--line);color:var(--ink)}
+.leader.alt .socs{margin-top:4px}
+.light .leader.alt .soc{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#f2f2ee}
